@@ -1,0 +1,5 @@
+{
+  "name": "GenAI Marketing Campaign Planner",
+  "description": "A sophisticated AI-driven platform that automates the creation of comprehensive marketing campaigns, including strategy, copy for multiple channels, and visual assets using Gemini API.",
+  "requestFramePermissions": []
+}
